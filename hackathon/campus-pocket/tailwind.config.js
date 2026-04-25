@@ -1,0 +1,46 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        brand: {
+          50:  '#F0F0FF',
+          100: '#E0E1FF',
+          200: '#C4C6FF',
+          300: '#A5A8FF',
+          400: '#8285F4',
+          500: '#6366F1',
+          600: '#4F46E5',
+          700: '#4338CA',
+          800: '#3730A3',
+          900: '#312E81',
+        },
+        surface: '#FFFFFF',
+        'surface-2': '#F8F9FC',
+        'surface-3': '#F1F3F9',
+        border: '#E4E7EF',
+        'border-2': '#CBD2E0',
+        ink: '#0F172A',
+        'ink-2': '#334155',
+        'ink-3': '#64748B',
+        'ink-4': '#94A3B8',
+        success: '#10B981',
+        warning: '#F59E0B',
+        danger:  '#EF4444',
+        info:    '#3B82F6',
+      },
+      fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+      borderRadius: { xl: '12px', '2xl': '16px', '3xl': '24px' },
+      boxShadow: {
+        xs:   '0 1px 2px rgba(15,23,42,0.04)',
+        sm:   '0 1px 4px rgba(15,23,42,0.06), 0 1px 2px rgba(15,23,42,0.04)',
+        md:   '0 4px 12px rgba(15,23,42,0.08)',
+        lg:   '0 8px 24px rgba(15,23,42,0.10)',
+        glow: '0 0 0 3px rgba(99,102,241,0.20)',
+      },
+    },
+  },
+  plugins: [],
+}
